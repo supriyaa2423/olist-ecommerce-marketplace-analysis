@@ -28,10 +28,10 @@ The original dataset consists of nine CSV files:
 8. `olist_sellers_dataset.csv`
 9. `product_category_name_translation.csv`
 
-## 5. Licence
-**CC BY-NC-SA 4.0 — Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International.**
+## 5. License
+**CC BY-NC-SA 4.0 — Creative Commons Attribution-Noncommercial-ShareAlike 4.0 International.**
 
-The dataset is subject to its original licence terms, including attribution, non-commercial use and share-alike requirements.
+The dataset is subject to its original license terms, including attribution, non-commercial use and share-alike requirements.
 
 Original dataset files are not redistributed in this repository. Users should obtain the data from the original Kaggle source and review the applicable licence terms.
 
