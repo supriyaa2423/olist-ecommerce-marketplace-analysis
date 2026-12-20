@@ -42,9 +42,48 @@ The dataset contains anonymized commercial e-commerce records covering customers
 
 **Licence:** CC BY-NC-SA 4.0. The original dataset will not be redistributed in this repository.
 
+## Database Setup & Initial Validation
+
+The dataset was imported into a dedicated SQL Server database named `Olist_Analytics`.
+
+### Database Structure
+- 9 imported tables
+- 8 primary keys
+- 6 foreign key constraints
+
+### Initial Data Validation
+- Verified record counts across all nine tables.
+- Checked primary key uniqueness.
+- Validated candidate foreign key relationships before creating constraints.
+- Identified 13 product records belonging to two categories missing from the translation table.
+- Preserved original records and documented the translation exception.
+- Identified missing geolocation coordinates without replacing or inventing values.
+
+Further data quality checks and exploratory analysis are in progress.
+
 ## Project Status
 
-**In Progress** — Database setup, dataset import, and validation.
+**Current Status: Database Setup and Initial Relationship Validation Completed**
+
+### Completed
+- Created the Olist_Analytics database in Microsoft SQL Server.
+- Imported all nine original dataset tables.
+- Resolved data import issues and validated record counts.
+- Identified and created eight primary keys.
+- Validated six foreign key relationships.
+- Created and verified six foreign key constraints.
+- Identified unmatched product category translations and documented the data quality exception.
+
+### In Progress
+- Systematic data quality checks.
+- Exploratory Data Analysis (EDA).
+- Business KPI identification.
+- Business-focused SQL analysis.
+
+### Upcoming
+- Advanced SQL analysis using joins, CTEs and window functions.
+- Business insights and recommendations.
+- Project documentation and final findings.
 
 ## Author
 
