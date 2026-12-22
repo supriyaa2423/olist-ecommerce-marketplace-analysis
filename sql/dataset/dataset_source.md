@@ -56,7 +56,7 @@ The CSV files are imported into Microsoft SQL Server for:
 ## 8. Data Handling
 The original CSV files are retained locally and are not included in this GitHub repository.
 
-SQL scripts, project documentation, validated analytical findings and selected screenshots will be maintained in this repository.
+SQL scripts, project documentation, SQL analysis and findings and selected screenshots will be maintained in this repository.
 
 ---
 
